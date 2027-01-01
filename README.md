@@ -12,7 +12,7 @@ Application web statique, sans serveur et sans compte. Elle s'installe sur Windo
 
 ## Données
 
-Les données restent dans le navigateur de chaque appareil. Rien n'est envoyé sur GitHub ni ailleurs. Le bouton **Réglages** sert à sauvegarder et à passer d'un appareil à l'autre. Dans **Marchés**, « Importer un fichier Excel » lit un classeur .xlsx avec les colonnes Produits, PU et Qté. Ne déposez ni votre fichier de données ni votre fichier Excel dans le dépôt : il serait public.
+Les données restent dans le navigateur de chaque appareil. Rien n'est envoyé sur GitHub ni ailleurs. Pour synchroniser, **Réglages > Synchronisation OneDrive** relie chaque appareil à un même fichier placé dans votre OneDrive (Chrome ou Edge récent) ; pour chaque fiche, la modification la plus récente est gardée. Le bouton **Réglages** sert à sauvegarder et à passer d'un appareil à l'autre. Dans **Marchés**, « Importer un fichier Excel » lit un classeur .xlsx avec les colonnes Produits, PU et Qté. Ne déposez ni votre fichier de données ni votre fichier Excel dans le dépôt : il serait public.
 
 ## Mot de passe
 
