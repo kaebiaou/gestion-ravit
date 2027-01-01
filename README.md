@@ -1,6 +1,6 @@
 # Gestion Ravit
 
-Application de ravitaillement de la maison : stock, achats aux marchés Tokpa et Gbegamey, demandes de prix en image JPG, vérification de factures.
+Application de ravitaillement de la maison : stock, achats au marché (Tokpa, Gbegamey et ceux que vous créez), demandes de prix en image JPG, vérification de factures.
 
 Application web statique, sans serveur et sans compte. Elle s'installe sur Windows 11 et Android, et fonctionne hors ligne après la première ouverture.
 
@@ -12,7 +12,11 @@ Application web statique, sans serveur et sans compte. Elle s'installe sur Windo
 
 ## Données
 
-Les données restent dans le navigateur de chaque appareil. Rien n'est envoyé sur GitHub ni ailleurs. Le bouton **Données** sert à sauvegarder et à passer d'un appareil à l'autre. Ne déposez pas votre fichier de données dans le dépôt : il serait public.
+Les données restent dans le navigateur de chaque appareil. Rien n'est envoyé sur GitHub ni ailleurs. Le bouton **Réglages** sert à sauvegarder et à passer d'un appareil à l'autre. Dans **Marchés**, « Importer un fichier Excel » lit un classeur .xlsx avec les colonnes Produits, PU et Qté. Ne déposez ni votre fichier de données ni votre fichier Excel dans le dépôt : il serait public.
+
+## Mot de passe
+
+Demandé à chaque ouverture et propre à chaque appareil. Il ferme l'écran de l'application, mais ne chiffre pas les données : une personne experte ayant accès à l'appareil déverrouillé pourrait les lire. En cas d'oubli, la question de secours permet d'en choisir un autre.
 
 ## Mise à jour
 

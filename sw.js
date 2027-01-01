@@ -1,6 +1,6 @@
 /* Hors ligne : changer VERSION à chaque mise à jour des fichiers. */
-const VERSION='ravit-1';
-const APP=['./','ocr.js','manifest.webmanifest','icon-192.png','icon-512.png','fonts/archivo.woff2'];
+const VERSION='ravit-2';
+const APP=['./','ocr.js','xlsx.js','manifest.webmanifest','icon-192.png','icon-512.png','fonts/archivo.woff2'];
 const BIG=['ocr/tesseract.min.js','ocr/worker.min.js','ocr/tesseract-core-simd-lstm.wasm.js','ocr/fra.traineddata.gz'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(VERSION).then(c=>c.addAll(APP)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('ravit-')&&k!==VERSION)await caches.delete(k);await self.clients.claim();
